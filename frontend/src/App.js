@@ -18,7 +18,9 @@ import Profile from './pages/Profile/Profile';
 import NotFound from './pages/NotFound/NotFound';
 import MainPage from './pages/MainPage';
 import AdminDashboard from './pages/AdminDashboard';
+
 import PostCrud from './pages/PostCrud';
+import BudgetDashboard from './pages/BudgetDashboard';
 
 // Context
 import { useAuthStore } from './store/authStore';
@@ -53,6 +55,7 @@ function App() {
           <Route path="categories" element={<ProtectedRoute><Categories /></ProtectedRoute>} />
           <Route path="profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
           <Route path="posts" element={<PostCrud />} />
+          <Route path="budget" element={<BudgetDashboard />} />
           <Route path="admin-dashboard" element={user && user.role === 'admin' ? <AdminDashboard /> : <Navigate to="/" replace />} />
         </Route>
         

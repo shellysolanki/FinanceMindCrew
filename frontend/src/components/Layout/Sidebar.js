@@ -18,6 +18,7 @@ const Sidebar = () => {
     { name: 'Accounts', href: '/accounts', icon: CreditCard },
     { name: 'Transactions', href: '/transactions', icon: TrendingUp },
     { name: 'Categories', href: '/categories', icon: Tag },
+    { name: 'Budget', href: '/budget', icon: CreditCard },
     { name: 'Profile', href: '/profile', icon: User },
   ];
 
